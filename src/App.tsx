@@ -15,10 +15,10 @@ const backgroundMusic = "/fani_ellie-goulding-love-me-like-you-do-mp3.mp3";
 
 const flowerCornerImage = "/silver_orchid_corner.png";
 const flowerArchImage = "/silver_orchid_arch.png";
-const brideGroomImage = "/a/f.jpeg";
+const brideGroomImage = "/a/a.jpeg";
 const venueImage = "/a/c.jpeg";
 const galleryImages = [
-  { src: "/a/a.jpeg", alt: "Vihara and Chamoth in the garden", position: "center 30%" },
+  { src: "/a/f.jpeg", alt: "Vihara and Chamoth under the trees", position: "center 35%" },
   { src: "/a/d.jpeg", alt: "Vihara and Chamoth close together", position: "center 25%" },
   { src: "/a/e.jpeg", alt: "Vihara and Chamoth walking down the steps", position: "center 60%" },
   { src: "/a/b.jpeg", alt: "Chamoth lifting Vihara", position: "center 55%" },
