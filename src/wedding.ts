@@ -10,8 +10,8 @@ export const WEDDING = {
   groomParents: ["Mr. Jayasiri", "Mrs. Ramya Hettiarachchi"],
 
   // Sri Lanka time (+05:30)
-  date: new Date("2026-01-15T09:30:00+05:30"),
-  dateLabel: "2026.01.15",
+  date: new Date("2027-01-15T09:30:00+05:30"),
+  dateLabel: "2027.01.15",
   startTime: "09:30 AM",
   endTime: "04:00 PM",
   poruwaTime: "10:00 AM",
