@@ -25,11 +25,9 @@ export const weddingWeekday = WEDDING.date
   .toLocaleDateString("en-US", { weekday: "long", timeZone: "Asia/Colombo" })
   .toUpperCase();
 
-/**
- * Google Apps Script web-app URL (see Code.ts).
- * Set VITE_SCRIPT_URL in Vercel / .env.local, or paste the URL here.
- */
-export const SCRIPT_URL: string = import.meta.env.VITE_SCRIPT_URL || "";
+/** Google Apps Script web-app URL (see Code.ts). */
+export const SCRIPT_URL =
+  "https://script.google.com/macros/s/AKfycbxr_zu-T5EMlC4e1pnrFEg4XAo2D5SK79r7l3nket6xmb5kCZQP5C1uMorjiNZvtxz10g/exec";
 
 /* ------------------------------------------------------------------ */
 /* Guest prefix logic                                                  */
